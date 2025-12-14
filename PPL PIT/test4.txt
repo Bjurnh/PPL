@@ -1,0 +1,9 @@
+START
+SET x TO 10
+IF x < 5 THEN
+    DISPLAY "small"
+ELSE
+    DISPLAY "big"
+ENDIF
+END
+

@@ -1,0 +1,10 @@
+START
+SET x TO 3
+SET y TO 7
+IF x < y THEN
+    DISPLAY "smaller"
+ELSE
+    DISPLAY "bigger"
+ENDIF
+END
+

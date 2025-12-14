@@ -1,0 +1,7 @@
+START
+SET a TO 3
+SET b TO 6
+SET sum TO a + b
+DISPLAY sum
+END
+

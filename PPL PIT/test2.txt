@@ -1,0 +1,7 @@
+START
+SET n TO 5
+FOR i FROM 1 TO n DO
+    DISPLAY i
+ENDFOR
+END
+
